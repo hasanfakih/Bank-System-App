@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AddLoanActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/parent">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginLeft="300dp"
+            android:layout_marginTop="30dp"
+            android:text="Add Loan"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/edtTxtName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="85dp"
+            android:hint="Loan Name:   " />
+
+        <TextView
+            android:id="@+id/txtName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="70dp"
+            android:text="Name:    "
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtTxtInitAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="170dp"
+            android:hint="Initial Amount:  " />
+
+        <TextView
+            android:id="@+id/txtInitAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="140dp"
+            android:text="Initial Amount:     "
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtTxtMonthlyROI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="255dp"
+            android:hint="Monthly ROI:  " />
+
+        <TextView
+            android:id="@+id/txtMonthlyROI"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="230dp"
+            android:text="Monthly ROI:     "
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtTxtMonthlyPayment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="340dp"
+            android:hint="Monthly Payment:   " />
+
+        <TextView
+            android:id="@+id/txtMonthlyPayment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="320dp"
+            android:text="Monthly Payment:     "
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtTxtInitDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="420dp"
+            android:layout_marginRight="150dp"
+            android:hint="Initial Date:   " />
+
+        <TextView
+            android:id="@+id/txtIniDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="400dp"
+            android:text="Initial Date: "
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnPickInitDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="280dp"
+            android:layout_marginTop="420dp"
+            android:text="pick Date" />
+
+        <EditText
+            android:id="@+id/edtTxtFinishDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="500dp"
+            android:layout_marginRight="150dp"
+            android:hint="Finish Date:   " />
+
+        <TextView
+            android:id="@+id/txtFinishDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="475dp"
+            android:text="Finish Date: "
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnPickFinishDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="280dp"
+            android:layout_marginTop="500dp"
+            android:text="pick Date" />
+
+        <Button
+            android:id="@+id/btnAddLoan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="580dp"
+            android:text="Add Loan" />
+
+        <TextView
+            android:id="@+id/txtWarning"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:text="Warnings"
+            android:textColor="@color/red"
+            android:visibility="gone"
+            android:layout_marginTop="690dp"
+            android:textSize="20sp"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </RelativeLayout>
+
+
+
+
+
+
+</androidx.core.widget.NestedScrollView>
